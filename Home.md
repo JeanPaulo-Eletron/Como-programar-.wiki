@@ -1,0 +1,1 @@
+Pretendo criar duas formas de leitura, a principal será a por story talling e a secundária por módulos de aprendizado.
